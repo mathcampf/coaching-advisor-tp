@@ -1,0 +1,9 @@
+{
+  "name": "coaching-advisor-tp",
+  "version": "0.1.0",
+  "description": "Agente advisor para treinadores esportivos com integração ao TrainingPeaks. Cria treinos, analisa execuções, gera resumos semanais e sugere prescrições baseadas na metodologia do treinador.",
+  "author": {
+    "name": "Coaching Advisor"
+  },
+  "keywords": ["treinamento", "trainingpeaks", "coach", "endurance", "assessoria"]
+}
